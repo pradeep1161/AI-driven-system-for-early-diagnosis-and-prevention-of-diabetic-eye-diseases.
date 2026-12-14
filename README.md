@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/cd3d26c6-6415-4b69-85b0-4818baa27289
+
 # 🩺 AI-DRIVE: Diabetic Eye Detection System
 
 A comprehensive AI-powered web application for detecting diabetic eye diseases using fundus and OCT image analysis.
